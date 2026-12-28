@@ -20,7 +20,7 @@ Create a `~/.sbt/1.0/plugins/sbt-updates.sbt` file (for sbt 1.x series), or `~/.
 addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "x.x.x")
 ```
 
-The latest version is [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.timushev.sbt/sbt-updates/badge.svg?subject=sbt-updates)](https://maven-badges.herokuapp.com/maven-central/com.timushev.sbt/sbt-updates/)
+The latest version is [![Maven Central](https://img.shields.io/maven-central/v/com.timushev.sbt/sbt-updates_2.12_1.0?label=sbt-updates)](https://central.sonatype.com/artifact/com.timushev.sbt/sbt-updates_2.12_1.0)
 
 <details>
 <summary>Global configuration that also works on sbt older than 1.9</summary>
